@@ -1,2 +1,4 @@
 .env
-/webappCode/app/public/serviceAccountKey.json
+.DS_Store
+*.zip
+serviceAccountKey.json
