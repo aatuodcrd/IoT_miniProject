@@ -39,7 +39,8 @@ This project is part of the Microprocessor and Internet of Things course. It con
    - Modify the `SSID_1` and `PASS_1` defines in both `FanAndLight.ino` and `WasherAndDryer.ino` to match your WiFi credentials.
 
 2. **Firebase Configuration**:
-   - Set the `PROJECT_IO` and `DATA_SECRET` defines in `FanAndLight.ino` with your Firebase project name and secret.
+   - Set the `PROJECT_IO` and `DATA_SECRET` defines in `FanAndLight.ino` with your Firebase project name and secret. Keep real values out of git — never commit them.
+   - Install the [firebase-arduino](https://github.com/FirebaseExtended/firebase-arduino) library through the Arduino IDE (it is no longer bundled in this repo).
 
 3. **Google Sheets and Google Apps Script**:
    - Create a Google Apps Script to handle data sent from the ESP8266 and update the `GScriptId` define in `WasherAndDryer.ino` with your script ID.
